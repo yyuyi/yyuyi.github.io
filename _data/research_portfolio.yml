@@ -1,4 +1,13 @@
 - year: 2026
+  title: "Evidence-Grounded Scientific Ideation with LLMs in Public Health and Social Work"
+  authors: "Yang Y, Li J, Strombom NA, Resendiz-Bontrud E, Yin S, Huang L, Fang Y, Fuenmayor-González L, Huang J, Huang J"
+  venue: "Translational Data Science for Social Impact"
+  status: "Accepted"
+  type: "Journal Publication"
+  domains: ["AI Methods", "Public Health", "Social Work & Mental Health"]
+  roles: ["First author", "Corresponding"]
+
+- year: 2026
   title: "A Scalable Multi-Agent Large Language Model Workflow to Support Grounded Theory Coding"
   authors: "Yang Y, Huang J, Yang F, Cao Z, Fang Y, Ji M, Yang Y, Huang L, An R"
   venue: "Journal of Social Computing"
