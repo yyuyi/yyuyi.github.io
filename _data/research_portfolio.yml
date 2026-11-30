@@ -26,7 +26,7 @@
   roles: ["Second author"]
 
 - year: 2026
-  title: "Using Transformer-Based Models to Monitor and Understand Momentary Affect Intensity from Smartphone Sensors"
+  title: "Incremental Value of Smartphone Sensing for Monitoring Momentary Affect Intensity in Adults Using Transformer-Based Models: Observational Study"
   authors: "Zhu Y, Yang Y, Thompson R"
   venue: "JMIR mHealth and uHealth"
   status: "In press"
