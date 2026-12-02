@@ -14,7 +14,7 @@ author_profile: false
       <div>
         <p class="home-eyebrow">Publications</p>
         <h1 id="portfolio-heading">Research across disciplines.</h1>
-        <p class="section-intro">Published, in-press, and accepted journal articles, CS conference papers, and book chapters.</p>
+        <p class="section-intro">Journal articles, CS conference papers, and book chapters.</p>
         <p class="publication-legend">My name appears in bold; * denotes corresponding authorship, and (co-first) denotes co-first authorship.</p>
       </div>
       <p class="section-count"><span id="portfolio-visible-count">{{ public_publications | size }}</span> of {{ public_publications | size }} works</p>
