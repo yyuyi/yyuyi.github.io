@@ -1,11 +1,9 @@
 {% assign presentation = include.item %}
-{% assign is_upcoming = false %}
-{% if presentation.status == 'Upcoming' and presentation.start_date > include.today %}{% assign is_upcoming = true %}{% endif %}
 <article class="presentation-card">
   <div class="presentation-card__meta">
     <span class="presentation-card__number">{{ include.number | prepend: '0' | slice: -2, 2 }}</span>
     {% unless include.hide_labels %}
-      {% if is_upcoming %}<span class="presentation-card__status">Upcoming</span>{% elsif presentation.status and presentation.status != 'Upcoming' %}<span class="presentation-card__status">{{ presentation.status | escape }}</span>{% endif %}
+      {% if presentation.status and presentation.status != 'Upcoming' %}<span class="presentation-card__status">{{ presentation.status | escape }}</span>{% endif %}
       {% if presentation.contribution_type %}<span class="presentation-card__contribution-type">{{ presentation.contribution_type | escape }}</span>{% endif %}
     {% endunless %}
   </div>

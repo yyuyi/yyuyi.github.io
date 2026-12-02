@@ -11,7 +11,6 @@ author_profile: false
     {% assign refereed_count = site.data.academic_activity.refereed_presentations | size %}
     {% assign non_refereed_count = site.data.academic_activity.non_refereed_presentations | size %}
     {% assign total_presentations = refereed_count | plus: non_refereed_count %}
-    {% assign presentation_today = site.time | date: '%Y-%m-%d' %}
     <header class="section-heading-row">
       <div>
         <p class="home-eyebrow">Conference presentations</p>
@@ -36,7 +35,7 @@ author_profile: false
           <h3 id="refereed-presentations-{{ year_group.name }}">{{ year_group.name }}</h3>
           <div class="presentation-grid">
             {% for item in year_group.items %}
-            {% include presentation-card.html item=item number=forloop.index today=presentation_today hide_labels="true" %}
+            {% include presentation-card.html item=item number=forloop.index hide_labels="true" %}
             {% endfor %}
           </div>
         </section>
@@ -59,7 +58,7 @@ author_profile: false
           <h3 id="non-refereed-presentations-{{ year_group.name }}">{{ year_group.name }}</h3>
           <div class="presentation-grid">
             {% for item in year_group.items %}
-            {% include presentation-card.html item=item number=forloop.index today=presentation_today %}
+            {% include presentation-card.html item=item number=forloop.index %}
             {% endfor %}
           </div>
         </section>
