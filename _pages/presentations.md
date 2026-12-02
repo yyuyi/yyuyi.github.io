@@ -36,7 +36,7 @@ author_profile: false
           <h3 id="refereed-presentations-{{ year_group.name }}">{{ year_group.name }}</h3>
           <div class="presentation-grid">
             {% for item in year_group.items %}
-            {% include presentation-card.html item=item number=forloop.index today=presentation_today %}
+            {% include presentation-card.html item=item number=forloop.index today=presentation_today hide_labels="true" %}
             {% endfor %}
           </div>
         </section>

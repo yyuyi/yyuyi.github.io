@@ -4,8 +4,10 @@
 <article class="presentation-card">
   <div class="presentation-card__meta">
     <span class="presentation-card__number">{{ include.number | prepend: '0' | slice: -2, 2 }}</span>
-    {% if is_upcoming %}<span class="presentation-card__status">Upcoming</span>{% elsif presentation.status and presentation.status != 'Upcoming' %}<span class="presentation-card__status">{{ presentation.status | escape }}</span>{% endif %}
-    {% if presentation.contribution_type %}<span class="presentation-card__contribution-type">{{ presentation.contribution_type | escape }}</span>{% endif %}
+    {% unless include.hide_labels %}
+      {% if is_upcoming %}<span class="presentation-card__status">Upcoming</span>{% elsif presentation.status and presentation.status != 'Upcoming' %}<span class="presentation-card__status">{{ presentation.status | escape }}</span>{% endif %}
+      {% if presentation.contribution_type %}<span class="presentation-card__contribution-type">{{ presentation.contribution_type | escape }}</span>{% endif %}
+    {% endunless %}
   </div>
   <h4>{% if presentation.link %}<a href="{{ presentation.link | escape }}" target="_blank" rel="noopener noreferrer">{{ presentation.title | escape }}</a>{% else %}{{ presentation.title | escape }}{% endif %}</h4>
   {% if presentation.authors %}
