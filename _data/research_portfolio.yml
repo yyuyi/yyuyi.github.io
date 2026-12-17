@@ -177,6 +177,16 @@
   domains: ["AI Methods", "Public Health"]
   roles: ["First author"]
 
+- year: 2027
+  title: "Questioning the Questions: Sustaining Self-Evolution in Reasoning Models"
+  authors: "Li J, Huang C, Huang L, Cai D, Gao S, Yang Y, Huang J"
+  venue: "2027 International Conference on Learning Representations (ICLR 2027)"
+  status: "Accepted"
+  type: "CS Conference"
+  domains: ["AI Methods"]
+  roles: ["Other"]
+  link: "https://openreview.net/forum?id=TMQXORjxix"
+
 - year: 2026
   title: "LUMINA: LongitUdinal MultImodal reasoNing Agent for Medical Imaging"
   authors: "An Z, Xie Y, Yu X, Yang Y, Chowdhury A, Qiu P"
