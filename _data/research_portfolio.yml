@@ -186,7 +186,7 @@
   type: "CS Conference"
   domains: ["AI Methods"]
   roles: ["Other"]
-  link: "https://openreview.net/forum?id=TMQXORjxix"
+  link: "https://arxiv.org/abs/2610.04299"
 
 - year: 2026
   title: "LUMINA: LongitUdinal MultImodal reasoNing Agent for Medical Imaging"
