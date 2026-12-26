@@ -31,6 +31,12 @@ honors:
     organization: "Sponsored by Eisai"
 
 guest_lectures:
+  - year: "2027"
+    month: "February"
+    title: "Guest Lecture: Evidence-Grounded Scientific Ideation with LLMs in Public Health and Social Work"
+    organization: "Grace Abbott School of Social Work · University of Nebraska at Omaha"
+    invited_by: "Invited by Dr. Mustafa Rfat"
+    invited_by_link: "https://www.unomaha.edu/college-of-public-affairs-and-community-service/social-work/about-us/dir-pages/dir-rfat-mustafa.php"
   - year: "2026"
     title: "Workshop: Building Auditable Qualitative Research Workflows with AI: Thematic Analysis, Grounded Theory, and Constant Comparative Analysis"
     organization: "NYU Meta-Research Symposium 2026, New York University, NY"
