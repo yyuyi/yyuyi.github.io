@@ -2,7 +2,7 @@
 layout: home
 permalink: /recognition/
 title: "Recognition"
-excerpt: "Honors, invited talks, workshops, leadership, and academic service"
+excerpt: "Honors, invited talks, workshops, academic leadership, service, and professional memberships"
 author_profile: false
 redirect_from:
   - /highlights/
@@ -13,16 +13,32 @@ redirect_from:
     <header class="section-heading-row">
       <div>
         <p class="home-eyebrow">Recognition</p>
-        <h1 id="recognition-heading">Honors, invited talks &amp; service.</h1>
-        <p class="section-intro">Selected honors, invited talks, workshops, academic leadership, and service contributions.</p>
+        <h1 id="recognition-heading">Honors, invited talks, service &amp; memberships.</h1>
+        <p class="section-intro">Selected honors, invited talks, workshops, academic leadership, service, and professional memberships.</p>
       </div>
     </header>
 
     <div class="academic-grid">
-      <article class="academic-panel">
-        <span class="academic-panel__label">Honors &amp; awards</span>
-        <ul>{% for item in site.data.academic_activity.honors %}<li><time>{{ item.year }}</time><div><strong>{% if item.title_link %}<a class="academic-title-link" href="{{ item.title_link }}" target="_blank" rel="noopener noreferrer">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</strong><span>{% if item.organization_link and item.organization_abbreviation == nil %}<a class="academic-org-link" href="{{ item.organization_link }}" target="_blank" rel="noopener noreferrer">{{ item.organization }}</a>{% else %}{{ item.organization }}{% if item.organization_link %} (<a class="academic-org-link" href="{{ item.organization_link }}" target="_blank" rel="noopener noreferrer">{{ item.organization_abbreviation }}</a>){% endif %}{% endif %}</span></div></li>{% endfor %}</ul>
-      </article>
+      <div class="academic-stack">
+        <article class="academic-panel">
+          <span class="academic-panel__label">Honors &amp; awards</span>
+          <ul>{% for item in site.data.academic_activity.honors %}<li><time>{{ item.year }}</time><div><strong>{% if item.title_link %}<a class="academic-title-link" href="{{ item.title_link }}" target="_blank" rel="noopener noreferrer">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</strong><span>{% if item.organization_link and item.organization_abbreviation == nil %}<a class="academic-org-link" href="{{ item.organization_link }}" target="_blank" rel="noopener noreferrer">{{ item.organization }}</a>{% else %}{{ item.organization }}{% if item.organization_link %} (<a class="academic-org-link" href="{{ item.organization_link }}" target="_blank" rel="noopener noreferrer">{{ item.organization_abbreviation }}</a>){% endif %}{% endif %}</span></div></li>{% endfor %}</ul>
+        </article>
+        <article class="academic-panel" aria-labelledby="memberships-heading">
+          <span class="academic-panel__label" id="memberships-heading">Professional Memberships</span>
+          <ul>
+            {% for item in site.data.academic_activity.memberships %}
+            <li>
+              <time>{{ item.year }}</time>
+              <div>
+                <strong><a class="academic-title-link" href="{{ item.organization_link | escape }}" target="_blank" rel="noopener noreferrer">{{ item.organization | escape }}</a></strong>
+                <span>{{ item.role | escape }}</span>
+              </div>
+            </li>
+            {% endfor %}
+          </ul>
+        </article>
+      </div>
 
       <div class="academic-stack">
         {% assign recognition_today = site.time | date: '%Y-%m-%d' %}

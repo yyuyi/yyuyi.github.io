@@ -1381,6 +1381,11 @@ $home-serif: "Times New Roman", Times, "Nimbus Roman No9 L", Georgia, serif;
   padding: clamp(5rem, 9vw, 8rem) 0;
   border-top: 1px solid var(--home-line);
   background: #f4efe9;
+
+  h1,
+  .section-intro {
+    text-wrap: balance;
+  }
 }
 
 .academic-grid {
@@ -1391,6 +1396,8 @@ $home-serif: "Times New Roman", Times, "Nimbus Roman No9 L", Georgia, serif;
 
 .academic-stack {
   display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
   gap: 1rem;
 }
 

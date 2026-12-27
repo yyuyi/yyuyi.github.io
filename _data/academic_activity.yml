@@ -30,6 +30,20 @@ honors:
     title: "Fudan University Medical School Scholarship"
     organization: "Sponsored by Eisai"
 
+memberships:
+  - year: "2026–Present"
+    organization: "American Public Health Association (APHA)"
+    organization_link: "https://www.apha.org/"
+    role: "Member"
+  - year: "2026–Present"
+    organization: "Social Work AI Network (SWAN)"
+    organization_link: "https://socialworkai.net/members/"
+    role: "Affiliate Member"
+  - year: "2025–Present"
+    organization: "Society for Social Work and Research (SSWR)"
+    organization_link: "https://sswr.org/"
+    role: "Member"
+
 guest_lectures:
   - year: "2027"
     month: "February"
